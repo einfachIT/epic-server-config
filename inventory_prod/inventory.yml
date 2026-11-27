@@ -2,35 +2,12 @@ all:
   children:
     raspberries:
       children:
-        epicraspberries:
-          hosts:
-            bastian-bukatz:
-            karla-bukatz:
-              #louisa-kellermann:
-            gloria-monn:
-            mathilda-meister:
-              #loni-lehmann:
-            amanda-weber:
-            erik-hegener:
-            samantha-bernet:
-            yara-schmid:
         ext_disk:
           hosts:
             epic-docker-host:
-        argon_case:
-          hosts:
-            epic-docker-host:
+            epic-piaas-host
         docker_host:
           hosts:
             epic-docker-host:
-    container:
-      children:
-        epic_backup:
-          hosts:
-            epic-backup:
-              ansible_connection: docker
-              remote_tmp: /tmp/.ansible
-              ansible_user: root
-              image: balenalib/raspberrypi4-64-debian-python
-              docker_keep_volumes: true # do not delete home directories when deleting container
-              docker_container_privileged: true
+        netboot_server:
+            epic-piaas-host
