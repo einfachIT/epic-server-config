@@ -4,7 +4,7 @@ all:
     docker_api: "tcp://{{ hostvars[docker_host].ansible_host }}:2375"
     ansible_docker_extra_args: "-H={{ docker_api }}"
     epic_domain: fritz.box
-    switch_ip: '192.168.2.176'
+    switch_ip: '192.168.2.21'
     snmp_community: private
   children:
     raspberries:
@@ -36,6 +36,6 @@ all:
             netboot_server:
               vars:
                 piaas_external_fqdn: "einfachit.ipv64.net"
-                piaas_internal_fqdn: "{{ hostname }}.{{epic_domain }}"
+                piaas_internal_fqdn: "{{ hostname }}.{{ epic_domain }}"
               hosts:
                 epic-docker-host:

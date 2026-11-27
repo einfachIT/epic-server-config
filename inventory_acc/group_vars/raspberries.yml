@@ -1,6 +1,6 @@
 ---
 ansible_connection: ssh
 ansible_user: epic
-  #ansible_ssh_pass: epic
+#ansible_ssh_pass: epic
 ansible_python_interpreter: /usr/bin/python3
 ansible_ssh_common_args: '-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null'
