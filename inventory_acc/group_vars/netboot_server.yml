@@ -1,0 +1,3 @@
+---
+piaas_external_fqdn: "einfachit.ipv64.net"
+piaas_internal_fqdn: "{{ hostname }}.{{ epic_domain }}"

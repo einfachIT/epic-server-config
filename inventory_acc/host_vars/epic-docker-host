@@ -1,0 +1,12 @@
+---
+hostname: "karl-heinz"
+raw_hostname: 'pi4-8gb-1'
+ansible_host: "{{ hostname }}.{{ epic_domain }}"
+switch_port_id: 52
+ext_disk_devices:
+  - ext_disk_device: '/dev/sda'
+    ext_disk_force_whipe: false
+    ext_disk_mountpoint: "/var/lib/docker"
+  - ext_disk_device: '/dev/sdb'
+    ext_disk_force_whipe: false
+    ext_disk_mountpoint: "/data"
