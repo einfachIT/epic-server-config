@@ -32,7 +32,7 @@ all:
                   hostname: "karl-heinz"
                   raw_hostname: 'pi4-8gb-1'
                   ansible_host: "{{ hostname }}.{{ epic_domain }}"
-                  switch_port_id: 52
+                  switch_port_id: 55
             netboot_server:
               vars:
                 piaas_external_fqdn: "einfachit.ipv64.net"
